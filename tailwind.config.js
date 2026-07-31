@@ -30,11 +30,5 @@ module.exports = {
       }
     },
   },
-  plugins: [
-    require("animatecss-tailwind-adapter")({
-      duration: "500ms",
-      delay: "2s",
-      iterationCount: "8",
-    }),
-  ],
+  plugins: [],
 };
